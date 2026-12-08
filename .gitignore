@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets are too big for GitHub
+data/
+
+# Datasets are too big for GitHub
+data/
